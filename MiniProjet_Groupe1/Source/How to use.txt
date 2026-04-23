@@ -1,0 +1,17 @@
+Le fichier Source contient les Dossier suivant :
+
+BeFS : le fichier pricipal c'est GUI V2 => genere interface graphique interactife ( il faut installer les lib numpy et pygame )
+	# New game pour aleatoirement creer un configuration 
+	# Solve pour resoudre le confugiration 
+	Apres la Resoultion 2 fichier .txt sont creer et placer au dossier gpahe_BeFS
+
+Grphe_BeFS: Contient 2 fichier txt + Graph_Gen.py
+	# Arbre_de_recherche : represent l'arbre de rechere sous forme : idNode :[[configuration] , score de h(n) , last move , idNodeParent ]
+	# Chemin_Optimal : sous espace de arbre de recherche represent le chemin vers configuration but
+	# Graph_Gen.py : executer pour creer un representation visuelle d'arbre de recherche sous forme .dot (il faut utiliser extention GraphicViz en VScode)
+	
+BFS: Contient un seul fichier .py qui genere interface graphic, cliquer sur les tuiles pour creer le probleme puis Solve pour le resoudre
+	# se fichier genere 2 fichier .txt en dossier graph_BFS
+
+graph_BFS : contient 2 fichier txt represent l'arbre de recherche et chemin vers la configuration but 
+	# Grapher.py : transforme arbre de recherche de forme textuelle (.txt) au forme visuelle (.dot)

@@ -1,0 +1,108 @@
+digraph PuzzleTree {
+  node [shape=plaintext];
+  0 [label=<
+                    <table border="1" cellborder="1" cellspacing="0">
+                        <tr><td colspan="5">Depth=1, h=5</td></tr>
+                        <tr><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr><tr><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td></tr><tr><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td></tr><tr><td>16</td><td>17</td><td>0</td><td>24</td><td>19</td></tr><tr><td>21</td><td>22</td><td>18</td><td>23</td><td>20</td></tr>
+                    </table>
+                >];
+                  1 [label=<
+                    <table border="1" cellborder="1" cellspacing="0">
+                        <tr><td colspan="5">Depth=2, h=4</td></tr>
+                        <tr><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr><tr><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td></tr><tr><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td></tr><tr><td>16</td><td>17</td><td>18</td><td>24</td><td>19</td></tr><tr><td>21</td><td>22</td><td>0</td><td>23</td><td>20</td></tr>
+                    </table>
+                >];
+                  2 [label=<
+                    <table border="1" cellborder="1" cellspacing="0">
+                        <tr><td colspan="5">Depth=2, h=6</td></tr>
+                        <tr><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr><tr><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td></tr><tr><td>11</td><td>12</td><td>0</td><td>14</td><td>15</td></tr><tr><td>16</td><td>17</td><td>13</td><td>24</td><td>19</td></tr><tr><td>21</td><td>22</td><td>18</td><td>23</td><td>20</td></tr>
+                    </table>
+                >];
+                  3 [label=<
+                    <table border="1" cellborder="1" cellspacing="0">
+                        <tr><td colspan="5">Depth=2, h=6</td></tr>
+                        <tr><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr><tr><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td></tr><tr><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td></tr><tr><td>16</td><td>17</td><td>24</td><td>0</td><td>19</td></tr><tr><td>21</td><td>22</td><td>18</td><td>23</td><td>20</td></tr>
+                    </table>
+                >];
+                  4 [label=<
+                    <table border="1" cellborder="1" cellspacing="0">
+                        <tr><td colspan="5">Depth=2, h=6</td></tr>
+                        <tr><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr><tr><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td></tr><tr><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td></tr><tr><td>16</td><td>0</td><td>17</td><td>24</td><td>19</td></tr><tr><td>21</td><td>22</td><td>18</td><td>23</td><td>20</td></tr>
+                    </table>
+                >];
+                  5 [label=<
+                    <table border="1" cellborder="1" cellspacing="0">
+                        <tr><td colspan="5">Depth=3, h=3</td></tr>
+                        <tr><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr><tr><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td></tr><tr><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td></tr><tr><td>16</td><td>17</td><td>18</td><td>24</td><td>19</td></tr><tr><td>21</td><td>22</td><td>23</td><td>0</td><td>20</td></tr>
+                    </table>
+                >];
+                  6 [label=<
+                    <table border="1" cellborder="1" cellspacing="0">
+                        <tr><td colspan="5">Depth=3, h=5</td></tr>
+                        <tr><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr><tr><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td></tr><tr><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td></tr><tr><td>16</td><td>17</td><td>18</td><td>24</td><td>19</td></tr><tr><td>21</td><td>0</td><td>22</td><td>23</td><td>20</td></tr>
+                    </table>
+                >];
+                  7 [label=<
+                    <table border="1" cellborder="1" cellspacing="0">
+                        <tr><td colspan="5">Depth=4, h=2</td></tr>
+                        <tr><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr><tr><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td></tr><tr><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td></tr><tr><td>16</td><td>17</td><td>18</td><td>0</td><td>19</td></tr><tr><td>21</td><td>22</td><td>23</td><td>24</td><td>20</td></tr>
+                    </table>
+                >];
+                  8 [label=<
+                    <table border="1" cellborder="1" cellspacing="0">
+                        <tr><td colspan="5">Depth=4, h=4</td></tr>
+                        <tr><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr><tr><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td></tr><tr><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td></tr><tr><td>16</td><td>17</td><td>18</td><td>24</td><td>19</td></tr><tr><td>21</td><td>22</td><td>23</td><td>20</td><td>0</td></tr>
+                    </table>
+                >];
+                  9 [label=<
+                    <table border="1" cellborder="1" cellspacing="0">
+                        <tr><td colspan="5">Depth=5, h=3</td></tr>
+                        <tr><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr><tr><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td></tr><tr><td>11</td><td>12</td><td>13</td><td>0</td><td>15</td></tr><tr><td>16</td><td>17</td><td>18</td><td>14</td><td>19</td></tr><tr><td>21</td><td>22</td><td>23</td><td>24</td><td>20</td></tr>
+                    </table>
+                >];
+                  10 [label=<
+                    <table border="1" cellborder="1" cellspacing="0">
+                        <tr><td colspan="5">Depth=5, h=1</td></tr>
+                        <tr><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr><tr><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td></tr><tr><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td></tr><tr><td>16</td><td>17</td><td>18</td><td>19</td><td>0</td></tr><tr><td>21</td><td>22</td><td>23</td><td>24</td><td>20</td></tr>
+                    </table>
+                >];
+                  11 [label=<
+                    <table border="1" cellborder="1" cellspacing="0">
+                        <tr><td colspan="5">Depth=5, h=3</td></tr>
+                        <tr><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr><tr><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td></tr><tr><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td></tr><tr><td>16</td><td>17</td><td>0</td><td>18</td><td>19</td></tr><tr><td>21</td><td>22</td><td>23</td><td>24</td><td>20</td></tr>
+                    </table>
+                >];
+                  12 [label=<
+                    <table border="1" cellborder="1" cellspacing="0">
+                        <tr><td colspan="5">Depth=6, h=0</td></tr>
+                        <tr><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr><tr><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td></tr><tr><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td></tr><tr><td>16</td><td>17</td><td>18</td><td>19</td><td>20</td></tr><tr><td>21</td><td>22</td><td>23</td><td>24</td><td>0</td></tr>
+                    </table>
+                >];
+                  13 [label=<
+                    <table border="1" cellborder="1" cellspacing="0">
+                        <tr><td colspan="5">Depth=6, h=2</td></tr>
+                        <tr><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr><tr><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td></tr><tr><td>11</td><td>12</td><td>13</td><td>14</td><td>0</td></tr><tr><td>16</td><td>17</td><td>18</td><td>19</td><td>15</td></tr><tr><td>21</td><td>22</td><td>23</td><td>24</td><td>20</td></tr>
+                    </table>
+                >];
+                  -2 [label=<
+                    <table border="1" cellborder="1" cellspacing="0">
+                        <tr><td colspan="5">Depth=7, h=0</td></tr>
+                        <tr><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr><tr><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td></tr><tr><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td></tr><tr><td>16</td><td>17</td><td>18</td><td>19</td><td>20</td></tr><tr><td>21</td><td>22</td><td>23</td><td>24</td><td>0</td></tr>
+                    </table>
+                >];
+                  -1 -> 0 [label="None"];
+  0 -> 1 [label="up"];
+  0 -> 2 [label="down"];
+  0 -> 3 [label="left"];
+  0 -> 4 [label="right"];
+  1 -> 5 [label="left"];
+  1 -> 6 [label="right"];
+  5 -> 7 [label="down"];
+  5 -> 8 [label="left"];
+  7 -> 9 [label="down"];
+  7 -> 10 [label="left"];
+  7 -> 11 [label="right"];
+  10 -> 12 [label="up"];
+  10 -> 13 [label="down"];
+  12 -> -2 [label="up"];
+}
